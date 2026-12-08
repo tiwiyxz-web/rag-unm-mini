@@ -11,7 +11,7 @@ Tugas Pertemuan 14 - Sistem Temu Kembali Informasi.
 
 ## Cara menjalankan
 1. `pip install -r requirements.txt`
-2. Atur API key: `set OPENAI_API_KEY=sk-...` (Windows) atau `export OPENAI_API_KEY=sk-...` (Mac/Linux)
+2. Atur API key: `$env:OPENAI_API_KEY="sk-..."` (Windows PowerShell) atau `export OPENAI_API_KEY=sk-...` (Mac/Linux)
 3. Buka PERTEMUAN 14.ipynb di VS Code lalu Run All.
 
 ## Struktur
