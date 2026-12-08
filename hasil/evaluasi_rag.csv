@@ -1,0 +1,11 @@
+Query,Faithfulness,Answer Relevance,Context Precision,CP ternormalisasi,Context Recall,Sumber nilai
+Q1,1.0,1.0,0.3333333333333333,1.0,1.0,proksi otomatis
+Q2,1.0,1.0,0.3333333333333333,1.0,1.0,proksi otomatis
+Q3,1.0,1.0,0.6666666666666666,1.0,1.0,proksi otomatis
+Q4,1.0,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,proksi otomatis
+Q5,1.0,1.0,0.3333333333333333,1.0,1.0,proksi otomatis
+Q6,1.0,0.5,0.3333333333333333,1.0,1.0,proksi otomatis
+Q7,1.0,1.0,0.3333333333333333,1.0,1.0,proksi otomatis
+Q8,1.0,1.0,0.3333333333333333,1.0,1.0,proksi otomatis
+Q9,1.0,1.0,0.3333333333333333,1.0,1.0,proksi otomatis
+Q10,1.0,1.0,,,,proksi otomatis
